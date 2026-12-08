@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buat kamu, yang dulu dekat</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400&family=Inter:wght@300;400;500&family=Caveat:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<audio id="song" loop preload="auto" src="about.mp3"></audio>
+<button id="mus" type="button" aria-pressed="false"><span class="eq"><i></i><i></i><i></i></span><span id="mt">🎵 putar musik</span></button>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="tag">sebuah cerita kecil</div>
+    <h1>Buat kamu,<br><em id="nama">[Namanya]</em></h1>
+    <p id="tw">Dulu aku bikin ini waktu kita masih deket.
+Sekarang aku lengkapin ceritanya, sampai habis.</p>
+    <div class="hint">ketuk › atau geser untuk membalik halaman</div>
+  </div>
+</section>
+
+<section class="chap">
+  <div class="wrap rv">
+    <div class="date">BAB 1</div>
+    <h2>Semuanya dimulai dari TikTok</h2>
+    <div class="card">Jujur, awalnya biasa banget. Cuma satu emoji lambaian dariku, dibales singkat sama kamu, terus lanjut ngobrol. Nggak ada momen dramatis kayak di film. Tapi entah kenapa, dari obrolan receh-receh itu aku jadi sering banget nungguin chat dari kamu. Aku sendiri nggak sadar kapan mulainya, tau-tau udah jadi kebiasaan aja.</div>
+    <div class="shot rv" data-src="foto/chat.jpg" data-cap="chat pertama kita, 5 Okt"></div>
+  </div>
+</section>
+
+<section class="chap">
+  <div class="wrap rv">
+    <div class="date">BAB 2</div>
+    <h2>Adek kelas, cuma beda satu angkatan</h2>
+    <div class="card">Waktu itu aku cuma iseng nanya, “kamu anak SMK Pasean kan ya?”, dan kamu jawab “iya”. Terus ternyata, lucunya, kamu itu adek kelasku sendiri. Satu sekolah, cuma beda satu angkatan. Aku sampai mikir, “hah, serius? sedeket itu?” Dunia emang sesempit itu ya. Orang yang awalnya cuma kukenal dari layar HP, ternyata selama ini sering banget lewat di sekitarku dan aku nggak sadar.</div>
+    <div class="card">Dari situ, tiap lihat namamu muncul di chat, rasanya tuh seneng sendiri. Hari yang tadinya biasa aja atau capek banget jadi ada yang ditungguin. Kamu tuh gampang banget bikin suasana jadi enak, dan aku suka banget sama vibes kamu. Kalau lagi bete, ngobrol bentar sama kamu aja udah cukup bikin mood-ku balik.</div>
+    <div class="card">Dan jujur, ini yang belum pernah kubilang ke kamu: kamu tuh salah satu alasan aku semangat ngejalanin hari-hari itu. Beneran, aku nggak lebay.</div>
+  </div>
+</section>
+
+<section class="chap">
+  <div class="wrap rv">
+    <div class="date">BAB 3</div>
+    <h2>Ada kartu kecil buat kamu</h2>
+    <div class="flip" id="flip"><div class="flip-in"><div class="face front" role="button" tabindex="0" aria-label="Buka kartu ucapan"><div class="ico">💌</div><div class="serif" style="font-size:1.7rem">Untukmu</div><div style="color:var(--muted);font-size:.85rem">ketuk untuk membalik kartunya</div></div><div class="face back"><p>kamu baik-baik yaa kedepannya. thank you for everything, makasih udah pernah hadir dan mau kenal sama aku sejauh ini. mungkin aku bukan orang yang bisa bikin kamu bahagia seperti yang kamu harapkan. aku udah coba semampu aku, tapi ternyata usaha aja nggak selalu cukup buat bikin semuanya tetap baik-baik aja.</p><p>sekarang kayaknya it's time for me to let you go. tugasku buat nemenin kamu sampai di sini aja. setelah ini, kita punya jalan masing-masing, dan mungkin udah nggak ada lagi cerita tentang aku dan kamu.</p><p>please take care of yourself, yaa. jangan terlalu keras sama diri sendiri, tetap bahagia, dan semoga setelah ini kamu ketemu banyak hal baik yang mungkin belum sempat kamu rasain selama sama aku.</p><p>maaf kalau selama ini aku lebih sering bikin kamu kecewa daripada bahagia. maaf juga kalau ada banyak hal dari aku yang ternyata jadi alasan kamu buat ngerasa capek. aku sadar, mungkin aku bukan orang yang tepat buat kamu.</p><p>one day, kalau kamu udah ketemu seseorang yang jauh lebih baik dari aku, seseorang yang bisa ngerti kamu tanpa harus kamu jelasin berkali-kali, yang bisa bikin kamu ngerasa cukup tanpa harus minta, please don't waste that chance. jangan sia-siain orang yang tulus sama kamu.</p><p>aku nggak tahu setelah ini kita bakal jadi apa, mungkin cuma dua orang yang pernah saling kenal dan sekarang jadi asing lagi. but that's okay, at least we once had our own story.</p><p>semoga kepergianku jadi awal dari hal-hal baik di hidup kamu. and if letting you go is the best thing I can do for you, then I'll learn to be okay with that.</p><p class="serif" style="color:var(--accent);font-size:1.1rem">goodbye, and be happy. even if it's no longer with me.</p><div style="text-align:center;margin-top:18px"><button id="unflip" type="button">balik kartunya</button></div></div></div></div>
+    <div class="quote">pelan-pelan aja bacanya ya</div>
+  </div>
+</section>
+
+<section class="strangers">
+  <div class="wrap">
+    <div class="story">
+      <h2 class="serif sh rv">lalu semuanya berubah. biasa.</h2>
+      <div class="card letter">
+        <p class="rv" style="transition-delay:0.4s">awalnya biasa aja sih. fine. ngobrol enak, nyambung, ya selayaknya orang deket lah.</p>
+        <p class="rv" style="transition-delay:1.0s">terus kamu mulai beda. bales singkat, dry text, tidur duluan padahal masih dini hari. oke, mungkin kamu emang capek. mungkin.</p>
+        <p class="rv" style="transition-delay:1.6s">aku diem dulu. santai. sampai akhirnya ya udah, capek juga.</p>
+        <p class="rv" style="transition-delay:2.2s">jadi aku nanya baik-baik, minta maaf kalau ada salahku yang bikin kamu jadi cuek. kamu bales: “salah apa?” sampai aku baca dua kali.</p>
+        <p class="rv" style="transition-delay:2.8s">padahal aku cuma takut ada yang keliru, terus kepikiran. ya wajar lah. btw, sebelum kamu bilang aku nyindir: iya, dikit.</p>
+        <p class="rv" style="transition-delay:3.4s">terus katamu, gausah dipikirin, biar nggak ngebebanin. hmm. buatku simpel aja logikanya: kalau aku nggak mikirin kamu, berarti aku nggak sayang. tapi yaudah, kamu yang paling tau.</p>
+        <p class="rv" style="transition-delay:4.0s">feelingku bilang kamu lagi deket sama temenmu. feelingku jarang salah. dan ya, bener: kamu udah punya orang lain.</p>
+        <p class="rv" style="transition-delay:4.6s">ohh. pantes. oke.</p>
+        <p class="rv" style="transition-delay:5.2s">nggak ada drama kok. kita jadi asing, aku nulis ini, kamu baca. selesai.</p>
+      </div>
+      <p class="serif last rv" style="transition-delay:6s">santai, aku nggak nyalahin siapa-siapa. aku cuma males nyimpen ini sendirian.</p>
+    </div>
+    <div class="shot rv late wide" data-src="foto/berantem.jpg" data-cap="waktu kita sempat berantem"></div>
+  </div>
+</section>
+
+<section id="akhir">
+  <div class="wrap">
+    <div class="gal-grid rv"><figure><img src="foto/1.jpg" alt="" loading="lazy"></figure><figure><img src="foto/2.jpg" alt="" loading="lazy"></figure><figure><img src="foto/3.jpg" alt="" loading="lazy"></figure><figure><img src="foto/4.jpg" alt="" loading="lazy"></figure><figure><img src="foto/5.jpg" alt="" loading="lazy"></figure><figure><img src="foto/6.jpg" alt="" loading="lazy"></figure><figure><img src="foto/7.jpg" alt="" loading="lazy"></figure><figure><img src="foto/8.jpg" alt="" loading="lazy"></figure><figure><img src="foto/9.jpg" alt="" loading="lazy"></figure><figure><img src="foto/10.jpg" alt="" loading="lazy"></figure><figure><img src="foto/11.jpg" alt="" loading="lazy"></figure><figure><img src="foto/12.jpg" alt="" loading="lazy"></figure></div>
+    <h2 class="serif thx rv" style="transition-delay:.5s">thank u for everything</h2>
+    <p class="quo rv" style="transition-delay:1s">bagaimanapun ujungnya, senang bisa mengenalmu.</p>
+    <p class="sign serif rv" style="transition-delay:1.5s">-Rian-</p>
+  </div>
+</section>
+
+<section id="confess">
+  <div class="wrap">
+    <div class="tag">12 · 12 · 2026</div>
+    <h2 style="font-size:clamp(1.7rem,6vw,2.4rem);margin:.3em 0">tanggal kembar, jujur doang</h2>
+    <div class="card memo">
+      <p>rencananya, hari ini aku mau confess ke kamu. soalnya menurutku 12.12 itu tanggal yang cantik.</p>
+      <p>tapi ternyata kamu udah punya orang baru, dan aku nggak mau nungguin orang yang udah punya orang lain.</p>
+      <p>jadi websitenya tetap kurilis. ada satu pesan yang kebuka tepat di 12/12/2026.</p>
+      <p class="serif" style="text-align:right;color:var(--accent);margin-bottom:0">see you.</p>
+    </div>
+    <p id="status" style="color:var(--muted)">ada yang mau kubilang. satu aja.</p>
+    <div class="count">
+      <div><b id="d">0</b><small>hari</small></div>
+      <div><b id="h">0</b><small>jam</small></div>
+      <div><b id="m">0</b><small>menit</small></div>
+      <div><b id="s">0</b><small>detik</small></div>
+    </div>
+    <button id="open" disabled>buka pesannya 💌</button>
+
+    <div id="confession" class="card">
+      <p class="serif big">hai, <span class="nm">[Namanya]</span>.</p>
+      <p>jujur, aku sebenarnya bingung harus mulai dari mana buat nyampein semua ini. ada banyak hal yang pengin aku omongin, banyak hal yang selama ini mungkin cuma aku simpan sendiri, dan ada beberapa kalimat yang sebenarnya sudah aku siapkan jauh-jauh hari, tapi ternyata nggak semuanya punya kesempatan buat disampaikan.</p>
+      <p>aku mau cerita sedikit tentang apa yang sebenarnya ada di pikiran aku selama ini. mungkin buat kamu, kedekatan kita kemarin cuma sebatas ngobrol biasa, saling nanya kabar, bercanda, cerita tentang hari masing-masing, atau sekadar mengisi waktu luang. tapi buat aku, semuanya nggak sesederhana itu. aku nggak tahu sejak kapan tepatnya aku mulai menaruh rasa, tapi yang jelas, semakin hari aku semakin menikmati setiap percakapan kita. sesederhana kamu membalas pesan aku, cerita tentang sesuatu yang mungkin menurut kamu nggak penting, atau sekadar mengirimkan hal-hal random, itu sudah cukup bikin hari aku terasa sedikit lebih baik.</p>
+      <p>aku juga nggak pernah punya niat buat datang ke kehidupan kamu hanya untuk main-main. dari awal, aku memang punya keinginan untuk mengenal kamu lebih jauh. aku ingin tahu bagaimana hari-hari kamu, apa yang bikin kamu bahagia, apa yang sedang kamu perjuangkan, apa yang sering bikin kamu kepikiran, bahkan hal-hal kecil yang mungkin nggak pernah kamu ceritakan ke orang lain. aku ingin menjadi seseorang yang bisa kamu ajak cerita tanpa harus merasa sedang mengganggu siapa pun.</p>
+      <p>dan tahu nggak? sebenarnya aku sudah punya satu tanggal yang aku tunggu-tunggu. tanggal 12 bulan 12 tahun 2026. mungkin terdengar sederhana, tapi tanggal itu sudah aku siapkan sebagai hari ketika aku ingin memberanikan diri untuk jujur tentang perasaan aku. aku ingin bilang kalau ternyata selama ini aku bukan cuma sekadar menikmati obrolan kita, tetapi aku memang punya perasaan lebih dari itu. aku ingin menyampaikan semuanya dengan cara yang baik, tanpa terburu-buru, karena menurut aku perasaan seseorang memang pantas disampaikan dengan kesungguhan.</p>
+      <p>tapi ternyata sebelum tanggal itu datang, keadaan sudah lebih dulu berubah.</p>
+      <p>aku mulai ngerasa ada yang berbeda dari kamu. entah sejak kapan, tapi perlahan cara kamu membalas pesan mulai berubah. yang biasanya terasa hangat, sekarang mulai terasa singkat. yang biasanya ada cerita panjang, sekarang cuma beberapa kata. yang biasanya aku merasa kamu juga excited ngobrol sama aku, sekarang rasanya seperti aku sedang berusaha mempertahankan percakapan sendirian.</p>
+      <p>awalnya aku berusaha berpikir positif. mungkin kamu lagi capek, mungkin ada banyak hal yang sedang kamu pikirkan, mungkin kamu lagi sibuk dengan urusan kamu sendiri. aku mencoba memahami semuanya karena aku sadar kamu juga punya kehidupan yang nggak selalu bisa aku pahami. aku nggak mau menjadi orang yang menuntut kamu harus selalu ada, harus selalu membalas cepat, atau harus selalu punya energi buat ngobrol sama aku.</p>
+      <p>tapi semakin lama, aku mulai sadar kalau mungkin bukan sekadar sibuk. mungkin memang ada sesuatu yang berubah. dan ternyata benar, kamu sudah punya seseorang.</p>
+      <p>jujur, bagian itu yang paling bikin aku terdiam. bukan karena aku merasa berhak melarang kamu dekat dengan siapa pun, bukan juga karena aku merasa kamu harus memilih aku. sama sekali bukan. kamu punya hak untuk menentukan siapa yang ingin kamu jadikan pasangan, dan aku nggak punya alasan untuk mengatur kehidupan kamu.</p>
+      <p>yang bikin aku sedih adalah kenyataan bahwa selama ini aku ternyata sedang menaruh harapan pada seseorang yang hatinya mungkin sudah punya tempat untuk orang lain.</p>
+      <p>aku cuma berharap kamu bisa lebih jujur sejak awal. kalau memang ada seseorang yang sedang kamu perjuangkan, kalau memang ada orang lain yang sudah lebih dulu menjadi bagian dari kehidupan kamu, sebenarnya aku lebih memilih untuk mengetahuinya daripada harus terus menebak-nebak perubahan sikap kamu. setidaknya aku bisa tahu harus menempatkan diri di mana. setidaknya aku nggak perlu bertanya-tanya apakah ada yang salah dari diri aku sampai kamu berubah sejauh itu.</p>
+      <p>karena kamu tahu, salah satu hal yang paling melelahkan itu bukan ketika seseorang pergi, tetapi ketika seseorang perlahan berubah tanpa pernah menjelaskan apa-apa. kita dibuat bertanya-tanya sendiri, mencoba mencari kesalahan sendiri, bahkan terkadang menyalahkan diri sendiri atas sesuatu yang sebenarnya bukan kesalahan kita.</p>
+      <p>aku nggak tahu apakah kamu pernah menyadari kalau ada seseorang di sini yang selalu berusaha mencari bahan obrolan supaya percakapan kita nggak berhenti. seseorang yang terkadang memikirkan harus membalas apa supaya kamu tetap nyaman. seseorang yang mungkin terlihat biasa saja ketika mengirim pesan, padahal sebenarnya ada perasaan yang ikut terselip di setiap percakapan itu.</p>
+      <p>mungkin kamu nggak pernah tahu seberapa sering aku menunggu balasan kamu. bukan berarti aku nggak punya kesibukan atau nggak punya kehidupan sendiri. hanya saja, ketika kita mulai menyukai seseorang, hal-hal kecil yang datang dari orang itu terkadang bisa terasa jauh lebih berarti daripada yang seharusnya.</p>
+      <p>dan sekarang aku mulai berpikir, ternyata selama ini aku terlalu sibuk menikmati kemungkinan tentang kita sampai lupa mempertimbangkan kemungkinan bahwa ternyata kita memang nggak akan pernah menjadi apa-apa.</p>
+      <p>it's funny, isn't it? aku sudah memikirkan bagaimana caranya menyampaikan perasaan aku pada tanggal 12 Desember nanti, sementara kamu mungkin bahkan sudah nggak punya keinginan untuk melanjutkan percakapan kita seperti dulu. aku sudah memikirkan kata-kata apa yang akan aku sampaikan, sementara kenyataannya kamu sudah memiliki seseorang yang mungkin setiap hari bisa mendengar cerita kamu secara langsung.</p>
+      <p>ada bagian dari diri aku yang ingin bilang bahwa aku kecewa. bukan karena kamu memilih orang lain, tetapi karena aku merasa usahaku selama ini seperti nggak pernah benar-benar kamu hargai. aku nggak pernah meminta kamu membalas perasaan aku. aku juga nggak pernah meminta kamu memberikan kepastian yang memang belum bisa kamu berikan. aku cuma berharap, kalau memang dari awal kamu nggak punya perasaan yang sama, jangan biarkan aku berjalan terlalu jauh dengan harapan yang ternyata cuma aku sendiri yang bangun.</p>
+      <p>aku tahu mungkin kamu akan membaca ini dan berpikir bahwa aku terlalu berlebihan. mungkin menurut kamu kita belum sejauh itu untuk membicarakan perasaan sedalam ini. dan mungkin memang benar, kita belum punya hubungan apa-apa. tapi bukan berarti perasaan seseorang yang belum sempat menjadi pasangan itu nggak nyata. seseorang tetap bisa kecewa meskipun belum pernah memiliki. seseorang tetap bisa sedih meskipun belum pernah kehilangan sesuatu yang secara resmi menjadi miliknya.</p>
+      <p>karena terkadang yang paling menyakitkan bukan kehilangan seseorang yang pernah kita miliki, tetapi kehilangan kesempatan untuk memiliki sesuatu yang bahkan belum sempat kita mulai.</p>
+      <p>aku juga nggak mau membuat kamu merasa bersalah hanya karena kamu sudah punya seseorang. aku nggak ingin menjadi alasan kamu bertengkar dengan siapa pun. aku nggak ingin merusak hubungan yang sedang kamu jalani. kalau memang dia adalah orang yang kamu pilih, aku harap kamu bisa menghargai dia dan hubungan kalian. jangan sampai ada orang lain yang merasakan hal yang sama seperti yang aku rasakan sekarang.</p>
+      <p>tapi satu hal yang ingin aku sampaikan, jangan terlalu mudah menganggap ketulusan seseorang sebagai sesuatu yang akan selalu tersedia kapan pun kamu mau. karena nggak semua orang yang datang dengan niat baik akan terus bertahan ketika merasa kehadirannya sudah nggak diinginkan. ada orang yang mungkin awalnya begitu antusias mengenal kamu, tetapi perlahan memilih diam karena sadar bahwa usahanya sudah nggak punya tempat.</p>
+      <p>dan mungkin suatu hari nanti, ketika kamu mengingat percakapan kita, kamu akan sadar bahwa pernah ada seseorang yang benar-benar ingin mengenal kamu tanpa maksud mempermainkan perasaan kamu. seseorang yang nggak datang hanya untuk mendapatkan perhatian sesaat. seseorang yang bahkan sudah menyiapkan keberanian untuk mengatakan bahwa dia menyukai kamu.</p>
+      <p>aku nggak tahu apakah kamu akan merasa kehilangan setelah membaca ini. aku juga nggak berharap kamu tiba-tiba berubah pikiran, meninggalkan seseorang, atau datang kembali hanya karena merasa nggak enak sama aku. please, jangan lakukan itu. aku nggak mau menjadi pilihan karena rasa kasihan. aku ingin dipilih karena memang seseorang menginginkan aku, bukan karena dia merasa bersalah telah membuat aku kecewa.</p>
+      <p>aku cuma ingin kamu tahu bahwa aku pernah seserius itu, meskipun pada akhirnya semuanya hanya berhenti sebagai cerita yang nggak sempat dimulai.</p>
+      <p>untuk tanggal 12 Desember nanti, sepertinya aku nggak perlu lagi menyiapkan apa-apa. tanggal yang tadinya aku bayangkan sebagai hari untuk mengungkapkan perasaan, sekarang justru menjadi pengingat bahwa nggak semua hal yang sudah kita rencanakan akan berjalan sesuai keinginan. mungkin memang ada beberapa orang yang hanya ditakdirkan untuk kita kenal, bukan untuk kita miliki. dan mungkin kamu adalah salah satunya.</p>
+      <p>terima kasih karena pernah menjadi bagian kecil dari hari-hari aku. terima kasih untuk setiap obrolan, setiap cerita, setiap tawa, dan setiap hal sederhana yang pernah membuat aku senang. aku nggak akan bilang semuanya sia-sia, karena bagaimanapun aku pernah bahagia mengenal kamu. hanya saja, aku berharap akhirnya nggak harus seperti ini.</p>
+      <p>aku akan belajar untuk berhenti menunggu sesuatu yang memang nggak pernah dijanjikan. aku akan belajar untuk nggak lagi mencari-cari alasan kenapa kamu berubah. aku juga akan belajar menerima bahwa terkadang kita harus mundur bukan karena sudah nggak punya perasaan, tetapi karena kita akhirnya sadar bahwa mempertahankan perasaan sendirian hanya akan menyakiti diri sendiri.</p>
+      <p>and one last thing, aku harap kamu nggak pernah menyesal telah mengenal aku. karena meskipun aku kecewa, aku nggak pernah menyesal pernah punya niat baik terhadap kamu. aku cuma sedikit menyayangkan bahwa seseorang yang datang dengan kesungguhan harus pulang dengan begitu banyak pertanyaan.</p>
+      <p>jaga diri baik-baik, ya. semoga hubungan kamu berjalan baik, semoga kamu selalu bahagia, dan semoga orang yang sekarang ada di samping kamu bisa memberikan hal-hal yang mungkin belum sempat aku berikan.</p>
+      <p>aku nggak akan meminta kamu untuk mengingat aku. tapi kalau suatu hari nanti kamu mengingat seseorang yang pernah begitu antusias menyambut pesan-pesan sederhana dari kamu, mungkin itu aku.</p>
+      <p>someone who once had a plan, a date, and a thousand things to say, but eventually chose silence because he realized that his feelings had nowhere to go.</p>
+      <p>take care of yourself. and thank you for everything.</p>
+      <p class="em">aku pernah berharap jadi seseorang yang kamu tunggu pesannya, tapi ternyata aku hanya seseorang yang harus belajar berhenti menunggu pesan dari kamu.</p>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+<script src="intro.js"></script>
+<script src="script.js"></script>
+<script src="ss.js"></script>
+<script src="galeri.js"></script>
+<script src="buku.js"></script>
+<script src="animasi.js"></script>
+<script src="rame.js"></script>
+</body>
+</html>
